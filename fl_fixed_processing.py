@@ -25,7 +25,7 @@ import warnings
 warnings.filterwarnings('ignore')
 
 # =============================================================================
-# CONFIGURATION
+# CONFIG
 # =============================================================================
 
 # Source — old drive where raw zip files live
@@ -86,7 +86,7 @@ REGISTRATION_KEEP_COLS = [
 # ]
 
 # =============================================================================
-# UTILITY FUNCTIONS
+# UTILITY FUNC
 # =============================================================================
 
 def clean_name(x):
@@ -216,7 +216,7 @@ def process_registration_chunk(chunk, county_code, snapshot_date):
 
 
 # # =============================================================================
-# # FL HISTORY CHUNK PROCESSING — uncomment to enable
+# # FL HISTORY CHUNK PROCESSING
 # # =============================================================================
 #
 # VOTING_METHOD_MAP = {
@@ -258,7 +258,7 @@ def process_registration_chunk(chunk, county_code, snapshot_date):
 
 
 # =============================================================================
-# SINGLE COUNTY FILE PROCESSOR
+# SINGLE COUNTY FILE 
 # =============================================================================
 
 def process_county_file(file_path, file_type):

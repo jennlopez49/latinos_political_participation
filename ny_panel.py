@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-NY Latino Voter Panel - Memory-efficient incremental version
+NY Latino Voter Panel
 """
 
 import pandas as pd
@@ -39,7 +39,7 @@ def extract_date_ny(filename):
     return pd.to_datetime(match.group(1), format="%Y.%m.%d") if match else None
 
 # =============================================================================
-# STEP 1: BASELINE COHORT - first file, active Latinos only
+# STEP 1: BASELINE - first file, active Latinos only
 # =============================================================================
 
 print("\nLoading baseline cohort...")
@@ -71,7 +71,7 @@ baseline_lookup = baseline_df.set_index("VoterID")[
 ].to_dict("index")
 
 # =============================================================================
-# STEP 2: INCREMENTAL PANEL
+# STEP 2:  PANEL
 # =============================================================================
 
 prev_snapshot = None
@@ -181,7 +181,7 @@ for i, f in enumerate(ny_files):
         prev_snapshot = None
 
 # =============================================================================
-# STEP 3: SAVE
+# SAVE
 # =============================================================================
 
 print("\nSaving...")

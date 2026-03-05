@@ -33,7 +33,7 @@ def extract_date(filename):
     return pd.to_datetime(match.group(1), format="%Y.%m.%d") if match else None
 
 # =============================================================================
-# STEP 1: BASELINE COHORT
+# STEP 1: BASELINE 
 # =============================================================================
 
 print("Loading baseline cohort...")
@@ -55,7 +55,7 @@ print(f"Baseline cohort: {len(baseline_df):,}")
 print(baseline_df["race_label"].value_counts())
 
 # =============================================================================
-# STEP 2: PROCESS EACH RACE GROUP - INCREMENTAL SUMMARISATION
+# STEP 2: PROCESS EACH RACE GROUP
 # =============================================================================
 
 for race_name, race_code in RACE_GROUPS.items():
@@ -187,7 +187,7 @@ for race_name, race_code in RACE_GROUPS.items():
             prev_snapshot = None
 
     # ==========================================================================
-    # SAVE SUMMARIES
+    # SAVE
     # ==========================================================================
 
     summary_df = pd.DataFrame([s for s in all_summaries if s is not None])
